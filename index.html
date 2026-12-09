@@ -75,13 +75,13 @@ header{position:sticky;top:0;z-index:20;background:var(--dark);color:#efe5db}
 .howw li{counter-increment:h;display:flex;align-items:center;gap:8px;background:var(--paper);border-radius:999px;padding:6px 14px 6px 6px;font-size:15px;font-weight:700;color:var(--ink)}
 .howw li::before{content:counter(h);width:26px;height:26px;border-radius:50%;background:var(--gold);color:#2b211c;font:400 13px/26px Domine,serif;text-align:center}
 .bios{display:grid;gap:18px;margin-top:28px}
-.bio{display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px}
+.bio{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:center;gap:22px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px}
 .bio .av{width:120px;height:120px;flex:none;font-size:34px;line-height:120px;border-radius:14px}
 .bio h3{font-size:22px}.bio .role{color:var(--gold);font-weight:700;font-size:15px;margin:2px 0 10px}
 .bio p{font-size:16px;margin:0 0 8px}
 .more-bio{border:0;padding:0}.more-bio summary{font-size:15px;color:var(--gold);padding:6px 30px 6px 0;min-height:36px;display:inline-block}.more-bio summary::after{top:0;font-size:22px}.more-bio p{padding-right:0}
 .bio .pend{color:var(--muted);font-style:italic}
-@media(max-width:600px){.mv{grid-template-columns:1fr}.bio{grid-template-columns:1fr}.bio .av{width:84px;height:84px;line-height:84px;font-size:26px}}
+@media(max-width:600px){.mv{grid-template-columns:1fr}.bio{grid-template-columns:1fr;gap:16px}.bio .av{width:120px;height:120px;line-height:120px;font-size:30px;justify-self:center}.bio h3,.bio .role{text-align:center}}
 .tabhead{background:var(--dark);color:#efe5db;padding:clamp(36px,5vw,60px) max(5vw,18px) clamp(28px,4vw,44px)}
 .tabhead h1{color:#fbf6f0;font-size:clamp(32px,4.4vw,48px);line-height:1.08;margin:4px 0 10px}
 .tabhead .k{color:var(--sand);font-weight:700}
