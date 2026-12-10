@@ -9,7 +9,7 @@
 <meta property="og:description" content="Más de 300 casos de éxito. Nosotros cuidamos el derecho de quien más amas tú.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_EC">
-<meta property="og:image" content="equipo.jpg">
+<meta property="og:image" content="equipo-invertida.jpg">
 <meta name="theme-color" content="#2b211c">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -82,8 +82,9 @@ p{margin:0 0 14px}
 /* Portada */
 .hero{position:relative;min-height:min(100svh,900px);display:grid;background:var(--darker);overflow:hidden;isolation:isolate}
 .hero picture,.hero .ph{position:absolute;inset:0;z-index:-2}
-.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:62% 28%;filter:grayscale(1) contrast(1.06) brightness(.82)}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(29,22,18,.92) 0%,rgba(29,22,18,.55) 42%,rgba(29,22,18,.05) 75%),linear-gradient(0deg,rgba(29,22,18,.6),transparent 40%)}
+.hero .ph{left:auto;width:min(54%,780px)}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.06) brightness(.85)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--darker) 0%,var(--darker) 40%,rgba(29,22,18,.55) 52%,rgba(29,22,18,0) 66%),linear-gradient(0deg,rgba(29,22,18,.55),transparent 35%)}
 .hero .wrap{align-self:end;width:100%;padding-bottom:clamp(48px,8vw,96px);padding-top:150px}
 .hero .eyebrow{color:var(--sand);font-weight:600;font-size:14px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px;display:flex;align-items:center;gap:14px}
 .hero .eyebrow::before{content:"";width:40px;height:1px;background:var(--sand)}
@@ -261,6 +262,11 @@ footer a{color:#e9dfd5;text-decoration:none}footer a:hover{color:var(--sand)}
   .team{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px}
 }
 @media(max-width:960px){
+  .hero{display:block;min-height:0}.hero::before{display:none}
+  .hero .ph{position:relative;inset:auto;width:auto;aspect-ratio:4/4.4;z-index:0}
+  .hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--darker) 0%,rgba(29,22,18,0) 45%),linear-gradient(180deg,rgba(29,22,18,.55),transparent 30%)}
+  .hero .ph img{object-position:50% 18%}
+  .hero .wrap{padding-top:0;margin-top:-90px;position:relative;z-index:1}
   .burger{display:block}
   .menu{position:fixed;inset:0;z-index:-1;height:auto;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;padding:120px var(--pad) 40px;background:var(--darker);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
   .menu a{font-size:26px;font-weight:300;padding:8px 0}
@@ -278,9 +284,7 @@ footer a{color:#e9dfd5;text-decoration:none}footer a:hover{color:var(--sand)}
   .tile{width:84px;height:84px}.tile img{height:58px}
   .top.solid .tile{width:68px;height:68px}.top.solid .tile img{height:46px}
   .burger{margin-top:10px}
-  .hero .ph img{object-position:58% 0}
   .hero .eyebrow{font-size:12px;letter-spacing:.12em}.hero .eyebrow::before{width:24px}
-  .hero::before{background:linear-gradient(0deg,rgba(29,22,18,.95) 0%,rgba(29,22,18,.7) 45%,rgba(29,22,18,.15) 80%)}
     .mv,.svc-grid,.pm-grid,.care-grid,.why,.frow{grid-template-columns:1fr}
   .svc,.svc:nth-child(2n),.svc:not(:nth-child(3n+1)){padding:28px 0;border-left:0}
   .steps{grid-template-columns:1fr;row-gap:0}
@@ -322,7 +326,7 @@ footer a{color:#e9dfd5;text-decoration:none}footer a:hover{color:var(--sand)}
 
 <!-- Portada -->
 <section class="hero" id="inicio">
-  <div class="ph"><img src="equipo.jpg" alt="" width="880" height="1100" fetchpriority="high"></div>
+  <div class="ph"><img src="equipo-invertida.jpg" alt="" width="880" height="1100" fetchpriority="high"></div>
   <div class="wrap">
     <div class="eyebrow">Abogados de familia · Quito, Ecuador</div>
     <h1>Cuidamos el derecho de <b>quien más amas.</b></h1>
@@ -365,7 +369,7 @@ footer a{color:#e9dfd5;text-decoration:none}footer a:hover{color:var(--sand)}
 
 <!-- Cifras -->
 <section class="figures" aria-label="Familia Legal en cifras">
-  <div class="ph"><img src="equipo.jpg" alt="" width="880" height="1100" loading="lazy"></div>
+  <div class="ph"><img src="equipo-invertida.jpg" alt="" width="880" height="1100" loading="lazy"></div>
   <div class="wrap">
     <p class="claim rv">Sabemos que los temas de familia nunca son solo legales.</p>
     <div class="box rv">
