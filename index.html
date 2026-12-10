@@ -3,414 +3,505 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Familia Legal · Abogados de familia</title>
+<title>Familia Legal · Abogados de familia en Quito</title>
 <meta name="description" content="Familia Legal, abogados de derecho de familia en Quito, Ecuador. Divorcios, alimentos, visitas, tenencia, sociedad conyugal y Servicio Legal Post Mortem: herencias, posesión efectiva, IESS, seguros y deudas.">
 <meta property="og:title" content="Familia Legal · Abogados de familia en Quito">
 <meta property="og:description" content="Más de 300 casos de éxito. Nosotros cuidamos el derecho de quien más amas tú.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_EC">
+<meta property="og:image" content="equipo-invertida.jpg">
+<meta name="theme-color" content="#2b211c">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Domine:wght@400;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Domine:wght@400;600&family=Manrope:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LegalService","name":"Familia Legal","telephone":"+593984687212","email":"familialegalnotificaciones@gmail.com","address":{"@type":"PostalAddress","streetAddress":"PH, Edificio Banco Bolivariano, Av. Naciones Unidas","addressLocality":"Quito","addressCountry":"EC"},"areaServed":"Ecuador","sameAs":["https://www.instagram.com/familia_legal.ec","https://www.facebook.com/familialegalec","https://www.tiktok.com/@familialegalec"]}
 </script>
 <style>
-/* VOICE: sereno, cercano y formal; un despacho que acompaña en el duelo.
-   IDEA: la hoja de ruta por escrito que el abogado entrega a la familia.
-   PICTURE: esa hoja de ruta en papel, con las 6 etapas y un sello, sobre el marrón de la marca.
-   COLOUR and TYPE: marrón #6b4535 y café oscuro de marca, arena y oro de acento; Domine + Nunito Sans.
-   LAYOUT: barra fija, portada con la hoja, bandas a todo ancho, contacto con formulario a WhatsApp. */
-:root{color-scheme:light dark;
---bg:light-dark(#f6f1ec,#1d1612);--paper:light-dark(#fffdfa,#2a201b);--cream:light-dark(#ede3da,#241b16);
---ink:light-dark(#2b211c,#f3ebe3);--text:light-dark(#4a3b33,#d9cdc2);--muted:light-dark(#7a685d,#a8998d);
---brown:#6b4535;--dark:#3b2c24;--gold:#b08d57;--sand:#e9c99a;--line:light-dark(#e2d6ca,#3a2e27);--wa:#1f8f4e}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Dirección de diseño
+   Despacho sobrio y editorial: fotografía en blanco y negro cálido a sangre, un único color de marca
+   (marrón Familia Legal) usado en bloques sólidos, mucho aire, tipografía sans ligera para el texto largo
+   y la serif de la marca solo para frases y cifras. Títulos de sección pequeños con un marcador triangular. */
+:root{
+  --ink:#1f1814;--text:#4b3f38;--muted:#857469;--line:#e4dbd2;
+  --paper:#ffffff;--bg:#faf7f4;--cream:#f1ebe5;
+  --brown:#6b4535;--brown-2:#7d5442;--dark:#2b211c;--darker:#1d1612;
+  --sand:#e9c99a;--gold:#b08d57;--wa:#1f8f4e;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Domine",Georgia,serif;
+  --pad:max(6vw,20px);--max:1200px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Domine,Georgia,serif;color:var(--ink);text-wrap:balance;margin:0}
-h2{font-size:clamp(28px,3.6vw,40px);line-height:1.12;font-weight:400;margin-bottom:14px}
-h3{font-size:19px;line-height:1.3}
-p{margin:0 0 12px}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--text);font:400 17px/1.7 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
 a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto}
-.band{padding:clamp(48px,6vw,88px) max(5vw,18px)}
-.lede{font-size:18px;max-width:62ch}
-.sec-k{font-weight:700;color:var(--gold);margin-bottom:6px;font-size:15px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font:700 16px/1.2 "Nunito Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-1px)}
-.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
-.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:#18773f}
-.btn-ghost{background:transparent;color:#fbf6f0;box-shadow:inset 0 0 0 1.5px rgba(251,246,240,.55)}
+h1,h2,h3,h4{color:var(--ink);margin:0;text-wrap:balance;font-family:var(--sans)}
+p{margin:0 0 14px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sec{padding:clamp(72px,9vw,128px) 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Títulos de sección con marcador triangular */
+.kicker{display:inline-flex;flex-direction:column;align-items:flex-start;gap:10px;font:700 clamp(28px,3.2vw,38px)/1.15 var(--sans);color:var(--brown);letter-spacing:-.01em;margin-bottom:22px}
+.kicker::after{content:"";width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-top:9px solid currentColor;margin-left:22px;opacity:.55}
+.on-dark .kicker{color:var(--sand)}
+.lead{font-weight:300;font-size:clamp(18px,1.6vw,21px);line-height:1.7;max-width:64ch;color:var(--text)}
+.on-dark{color:#d9ccc1}.on-dark h2,.on-dark h3,.on-dark h4{color:#fbf6f0}.on-dark .lead{color:#e6dbd1}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;font:700 15px/1.2 var(--sans);letter-spacing:.02em;text-decoration:none;border:0;cursor:pointer;transition:background .2s,color .2s,transform .2s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
 .btn svg{width:20px;height:20px;flex:none}
-/* header */
-header{position:sticky;top:0;z-index:20;background:var(--dark);color:#efe5db}
-.nav{display:flex;align-items:center;gap:20px;padding:10px max(5vw,18px);max-width:1280px;margin:0 auto}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fbf6f0;font-family:Domine,serif;font-weight:700;line-height:1.1}
-.brand img{height:44px;width:auto}
-.brand small{display:block;font:400 13px "Nunito Sans",sans-serif;color:var(--sand)}
-.links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
-.links a{text-decoration:none;font-weight:700;font-size:15px;color:#e9dfd5}.links a:hover{color:var(--sand)}
-.nav .btn{min-height:42px;padding:9px 18px;font-size:15px}
-.links a{padding:8px 2px;border-bottom:2px solid transparent}
-.links a[aria-current=page]{color:var(--sand);border-bottom-color:var(--sand)}
-.view[hidden]{display:none}
-.mv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,32px);align-items:stretch}
-.mvc{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 28px}
-.mvc h3{font-size:24px;margin-bottom:10px;color:var(--brown)}
-:root[data-theme=dark] .mvc h3{color:var(--sand)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mvc h3{color:var(--sand)}}
-.mvc p{margin:0;font-size:17px}
-.photo{margin:clamp(24px,3vw,36px) 0 0;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,var(--dark),var(--brown));aspect-ratio:16/7;min-height:220px;display:grid;place-items:center;text-align:center;color:#efe5db;position:relative}
-.photo img.ph{width:58px;opacity:.85;margin:0 auto 10px;display:block}
-.photo span{font-weight:700;font-size:16px}
-.photo small{display:block;color:var(--sand);font-size:14px;margin-top:4px}
-.team-img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
-.bio img.av{object-fit:cover;padding:0}
-.hphoto{margin:0;aspect-ratio:4/5;max-height:620px;width:100%;max-width:500px;justify-self:center;min-height:0;background:linear-gradient(135deg,rgba(59,44,36,.9),rgba(43,33,28,.95));box-shadow:0 30px 60px -20px rgba(20,10,5,.55);border:1px solid rgba(233,201,154,.25)}
-.howw{margin-top:clamp(24px,3vw,36px);background:var(--cream);border-radius:14px;padding:20px 24px}
-.howw h3{font-size:19px;margin-bottom:12px}
-.howw ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px;counter-reset:h}
-.howw li{counter-increment:h;display:flex;align-items:center;gap:8px;background:var(--paper);border-radius:999px;padding:6px 14px 6px 6px;font-size:15px;font-weight:700;color:var(--ink)}
-.howw li::before{content:counter(h);width:26px;height:26px;border-radius:50%;background:var(--gold);color:#2b211c;font:400 13px/26px Domine,serif;text-align:center}
-.bios{display:grid;gap:18px;margin-top:28px}
-.bio{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:center;gap:22px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px}
-.bio .av{width:120px;height:120px;flex:none;font-size:34px;line-height:120px;border-radius:14px}
-.bio h3{font-size:22px}.bio .role{color:var(--gold);font-weight:700;font-size:15px;margin:2px 0 10px}
-.bio p{font-size:16px;margin:0 0 8px}
-.more-bio{border:0;padding:0}.more-bio summary{font-size:15px;color:var(--gold);padding:6px 30px 6px 0;min-height:36px;display:inline-block}.more-bio summary::after{top:0;font-size:22px}.more-bio p{padding-right:0}
-.bio .pend{color:var(--muted);font-style:italic}
-@media(max-width:600px){.mv{grid-template-columns:1fr}.bio{grid-template-columns:1fr;gap:16px}.bio .av{width:120px;height:120px;line-height:120px;font-size:30px;justify-self:center}.bio h3,.bio .role{text-align:center}}
-.tabhead{background:var(--dark);color:#efe5db;padding:clamp(36px,5vw,60px) max(5vw,18px) clamp(28px,4vw,44px)}
-.tabhead h1{color:#fbf6f0;font-size:clamp(32px,4.4vw,48px);line-height:1.08;margin:4px 0 10px}
-.tabhead .k{color:var(--sand);font-weight:700}
-.tabhead p{max-width:62ch;margin:0}
-.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
-.next a{display:block;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
-.next a b{display:block;font:400 21px/1.25 Domine,serif;color:var(--ink);margin-bottom:4px}
-.next a span{font-size:15.5px}.next a em{display:block;font-style:normal;font-weight:700;color:var(--gold);margin-top:8px}
-@media(max-width:900px){.nav{flex-wrap:wrap;row-gap:4px}.nav .btn{margin-left:auto}.links{order:3;width:100%;margin:0;gap:18px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.links a{flex:none;white-space:nowrap}}
-/* hero */
-.hero{background:var(--brown);color:#efe5db;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:auto -10% -40% 40%;height:80%;background:radial-gradient(closest-side,rgba(233,201,154,.22),transparent);pointer-events:none}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;position:relative;z-index:1}
-.hero h1{color:#fbf6f0;font-size:clamp(38px,5.4vw,58px);line-height:1.05;margin:6px 0 18px}
-.hero .k{color:var(--sand);font-weight:700}
-.tag{border-left:2px solid var(--gold);padding-left:16px;font-family:Domine,serif;font-size:clamp(19px,2.2vw,23px);line-height:1.4;color:#fbf6f0;margin-bottom:22px}
-.hero p{max-width:52ch}
-.stat{display:flex;align-items:center;gap:14px;margin:0 0 20px}
-.stat b{font:700 clamp(40px,5vw,54px)/1 Domine,serif;color:var(--sand);white-space:nowrap}
-.stat span{font-weight:700;font-size:16px;line-height:1.3;color:#fbf6f0}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 14px}
-.price{font-size:15px;color:var(--sand)}
-.topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
-.topics li{font-size:14px;font-weight:700;padding:5px 12px;border-radius:999px;background:rgba(59,44,36,.55);color:#f1e6da}
-/* route sheet picture */
-.sheet{background:#fffdfa;color:#4a3b33;border-radius:6px;padding:28px 28px 24px;box-shadow:0 30px 60px -20px rgba(20,10,5,.55),0 2px 0 #e7dccf;transform:rotate(1.2deg);position:relative;max-width:470px;justify-self:center;width:100%}
-.sheet::before{content:"";position:absolute;inset:8px -8px -8px 8px;background:#e9dccd;border-radius:6px;z-index:-1;transform:rotate(-2.4deg)}
-.sheet .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #e2d6ca;padding-bottom:10px;margin-bottom:14px}
-.sheet .hd b{font-family:Domine,serif;font-size:19px;color:#2b211c}
-.sheet .hd span{font-size:13px;color:#8a7466}
-.sheet ol{list-style:none;margin:0;padding:0;counter-reset:s}
-.sheet li{counter-increment:s;display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:7px 0;border-bottom:1px dashed #e6dbcf;font-size:15px}
-.sheet li::before{content:counter(s);width:28px;height:28px;border-radius:50%;background:#b08d57;color:#2b211c;font:700 14px/28px Domine,serif;text-align:center}
-.sheet li b{color:#2b211c;font-weight:700}
-.sheet li i{font-style:normal;width:18px;height:18px;border-radius:4px;border:1.5px solid #c9b59a}
-.sheet li.ok i{background:#b08d57;border-color:#b08d57;position:relative}
-.sheet li.ok i::after{content:"";position:absolute;left:5px;top:1px;width:5px;height:10px;border:solid #fffdfa;border-width:0 2px 2px 0;transform:rotate(45deg)}
-.sheet .ft{display:flex;justify-content:space-between;align-items:end;margin-top:16px;font-size:13px;color:#8a7466}
-.seal{width:84px;height:84px;border-radius:50%;border:2px solid #b08d57;display:grid;place-items:center;text-align:center;font:700 11px/1.2 "Nunito Sans",sans-serif;color:#8a5a3c;transform:rotate(-12deg);box-shadow:inset 0 0 0 4px #fffdfa,inset 0 0 0 5px #b08d57}
-@media (prefers-reduced-motion:no-preference){.sheet li.ok i{animation:tick .5s ease-out both}.sheet li:nth-child(2) i{animation-delay:.5s}@keyframes tick{from{transform:scale(0)}to{transform:scale(1)}}.btn{transition:transform .15s,background .15s}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
-/* post mortem block */
-.pm{background:var(--brown);color:#efe5db}
-.pm h2,.pm h3.t{color:#fbf6f0}.pm .sec-k{color:var(--sand)}
-.pm .lede{color:#efe5db}
-.pm .tag{margin:6px 0 18px}
-.badge{display:inline-block;background:var(--sand);color:#2b211c;font-weight:800;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:10px}
-.svc.hl{background:var(--brown);border-color:var(--brown);color:#efe5db}
-.svc.hl h3{color:#fbf6f0}.svc.hl svg{color:var(--sand)}
-.svc .more{display:inline-block;margin-top:10px;font-weight:700;color:var(--sand)}
-.pmnav{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
-.pmnav a{font-weight:700;font-size:15px;padding:8px 14px;border-radius:999px;background:rgba(59,44,36,.55);color:#f1e6da;text-decoration:none}
-.pmnav a:hover{background:var(--dark)}
-.svc.pmc{background:rgba(59,44,36,.45);border-color:rgba(233,201,154,.25);color:#e9dfd5}
-.svc.pmc h3{color:#fbf6f0}.svc.pmc svg{color:var(--sand)}
-/* services */
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));margin-top:28px}
-.svc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
-.svc svg{width:34px;height:34px;color:var(--gold);margin-bottom:8px}
-.svc p{font-size:16px;margin:6px 0 0}
-.svl{list-style:none;margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--line)}
-.svl li{position:relative;padding:4px 0 4px 18px;font-size:15.5px;color:var(--ink)}
-.svl li::before{content:"";position:absolute;left:2px;top:13px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
-/* route */
+.btn-dark{background:var(--darker);color:#fff}.btn-dark:hover{background:#000}
+.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:#18773f}
+.btn-line{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+.link{font-weight:700;color:var(--brown);text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.link::after{content:"→";transition:transform .2s var(--ease)}.link:hover::after{transform:translateX(4px)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* Cabecera */
+.top{position:fixed;inset:0 0 auto;z-index:40;transition:background .3s,box-shadow .3s}
+.top .bar{display:flex;align-items:flex-start;gap:24px;max-width:1360px;margin:0 auto;padding:0 var(--pad)}
+.tile{flex:none;background:var(--brown);width:112px;height:112px;display:grid;place-items:center;transition:width .3s var(--ease),height .3s var(--ease);text-decoration:none}
+.tile img{height:76px;width:auto;transition:height .3s var(--ease)}
+.menu{display:flex;align-items:center;gap:30px;margin-left:auto;height:84px}
+.menu a{color:#fbf6f0;text-decoration:none;font-weight:600;font-size:14.5px;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+.menu a:hover,.menu a.on{border-bottom-color:var(--sand)}
+.menu .btn{padding:10px 18px;min-height:42px;border:0}
+.top.solid{background:rgba(29,22,18,.96);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.top.solid .tile{width:84px;height:84px}.top.solid .tile img{height:58px}
+.burger{display:none;margin-left:auto;align-self:center;background:none;border:0;color:#fff;width:48px;height:48px;cursor:pointer;margin-top:18px}
+.burger span,.burger span::before,.burger span::after{display:block;width:24px;height:2px;background:currentColor;position:relative;margin:auto;transition:transform .25s,opacity .2s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}.burger span::before{top:-7px}.burger span::after{top:7px}
+.menu-open .burger span{background:transparent}.menu-open .burger span::before{transform:translateY(7px) rotate(45deg)}.menu-open .burger span::after{transform:translateY(-7px) rotate(-45deg)}
+
+/* Portada */
+.hero{position:relative;min-height:min(100svh,900px);display:grid;background:var(--darker);overflow:hidden;isolation:isolate}
+.hero picture,.hero .ph{position:absolute;inset:0;z-index:-2}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:62% 28%;filter:grayscale(1) contrast(1.06) brightness(.82)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(29,22,18,.92) 0%,rgba(29,22,18,.55) 42%,rgba(29,22,18,.05) 75%),linear-gradient(0deg,rgba(29,22,18,.6),transparent 40%)}
+.hero .wrap{align-self:end;width:100%;padding-bottom:clamp(48px,8vw,96px);padding-top:150px}
+.hero .eyebrow{color:var(--sand);font-weight:600;font-size:14px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px;display:flex;align-items:center;gap:14px}
+.hero .eyebrow::before{content:"";width:40px;height:1px;background:var(--sand)}
+.hero h1{color:#fff;font:300 clamp(40px,6vw,80px)/1.04 var(--sans);letter-spacing:-.025em;max-width:13ch}
+.hero h1 b{font-weight:700}
+.panel{margin-top:clamp(28px,4vw,44px);background:var(--brown);color:#f4ebe2;padding:clamp(24px,3vw,36px) clamp(24px,3vw,40px);max-width:560px;position:relative}
+.panel .q{font:400 clamp(20px,2vw,24px)/1.45 var(--serif);color:#fff;margin:0 0 20px}
+.panel .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* Banda de presentación (bloque de color) */
+.intro{background:var(--brown);color:#f2e8de}
+.intro .lead{color:#f6eee6;font-size:clamp(19px,1.8vw,23px);max-width:none}
+.intro .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(32px,6vw,96px);align-items:start}
+.intro .kicker{color:#fff}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:40px;padding-top:36px;border-top:1px solid rgba(255,255,255,.18)}
+.mv h3{color:var(--sand);font-size:14px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.mv p{font-size:16px;font-weight:300;margin:0;color:#efe4da}
+
+/* Servicios */
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:48px;border-top:1px solid var(--line)}
+.svc{padding:36px 32px 36px 0;border-bottom:1px solid var(--line)}
+.svc:not(:nth-child(3n+1)){padding-left:32px;border-left:1px solid var(--line)}
+.svc svg{width:44px;height:44px;color:var(--brown);margin-bottom:22px}
+.svc h3{font-size:20px;font-weight:700;margin-bottom:10px;letter-spacing:-.01em}
+.svc p{font-size:15.5px;font-weight:300;color:var(--text)}
+.svc ul{list-style:none;margin:16px 0 18px;padding:0;font-size:15px}
+.svc li{padding:5px 0 5px 18px;position:relative;color:var(--ink)}
+.svc li::before{content:"";position:absolute;left:0;top:15px;width:8px;height:1px;background:var(--gold)}
+
+/* Banda fotográfica con cifras */
+.figures{position:relative;isolation:isolate;color:#fff;overflow:hidden;background:var(--darker)}
+.figures{background:radial-gradient(120% 90% at 85% 10%,#3b2c24 0%,var(--darker) 60%)}
+.figures::before{content:"";position:absolute;z-index:-1;right:-4%;top:50%;width:min(42vw,560px);aspect-ratio:240/250;transform:translateY(-50%);background:url(logo.png) top center/100% auto no-repeat;opacity:.06}
+.figures .wrap{padding-block:clamp(80px,11vw,150px)}
+.figures .box{background:linear-gradient(135deg,var(--brown),#4a3226);padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.fig b{display:block;font:400 clamp(40px,5vw,64px)/1 var(--serif);color:#fff;letter-spacing:-.02em}
+.fig span{display:block;margin-top:12px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--sand)}
+.figures .claim{margin:0 0 28px;font:300 clamp(22px,2.4vw,30px)/1.35 var(--sans);max-width:28ch;letter-spacing:-.01em}
+
+/* Post Mortem */
+.pm{background:var(--dark)}
+.pm-head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.ribbon{width:38px;height:56px;color:#0d0a08;margin-bottom:22px;filter:drop-shadow(0 0 0 rgba(233,201,154,.0))}
+.ribbon path{stroke:var(--sand);stroke-width:1}
+.pm .badge{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--dark);background:var(--sand);padding:6px 12px;margin-bottom:18px}
+.pm h2{font:300 clamp(34px,4.4vw,56px)/1.08 var(--sans);letter-spacing:-.03em}
+.pm h2 b{font-weight:700}
+.pm .quote{font:400 clamp(20px,2vw,24px)/1.5 var(--serif);color:#fff;border-left:2px solid var(--gold);padding-left:22px;margin:0}
+.pm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(233,201,154,.16);margin-top:64px;border:1px solid rgba(233,201,154,.16)}
+.pm-grid article{background:var(--dark);padding:32px 28px;transition:background .25s}
+.pm-grid article:hover{background:#33271f}
+.pm-grid svg{width:34px;height:34px;color:var(--sand);margin-bottom:18px}
+.pm-grid h3{font-size:18px;margin-bottom:8px}
+.pm-grid p{font-size:15px;font-weight:300;margin:0;color:#cfc1b5}
+
+/* Ruta en 6 etapas */
 .route{background:var(--cream)}
-.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px 28px;counter-reset:r}
-.steps li{counter-increment:r;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;background:var(--paper);border-radius:12px;padding:18px 20px}
-.steps li::before{content:counter(r);width:48px;height:48px;border-radius:50%;background:var(--gold);color:#2b211c;font:400 22px/48px Domine,serif;text-align:center}
-.steps p{font-size:16px;margin:4px 0 0}
-/* start */
-.start .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
-.how{list-style:none;padding:0;margin:20px 0 0}
-.how li{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
-.how li span{flex:0 0 34px;height:34px;border-radius:50%;background:var(--brown);color:#fff;font:700 15px/34px Domine,serif;text-align:center}
-.fee{background:var(--dark);color:#e9dfd5;border-radius:16px;padding:28px}
-.fee .amt{font-family:Domine,serif;font-size:clamp(44px,6vw,60px);color:#fbf6f0;line-height:1;white-space:nowrap}
-.fee h3{color:#fbf6f0;margin:8px 0 10px}
-.fee ul{padding-left:20px;margin:12px 0 20px}.fee li{margin-bottom:6px}
-.fee .ref{border-top:1px solid rgba(233,201,154,.3);padding-top:14px;font-size:15px;color:var(--sand)}
-/* care */
-.care{background:var(--cream)}
-.care .grid .svc{border:0;display:grid;grid-template-columns:36px 1fr;gap:12px}
-.care .n{width:34px;height:34px;border-radius:50%;background:var(--gold);color:#2b211c;font:400 16px/34px Domine,serif;text-align:center}
-.care h3{font-size:17px;color:var(--brown)}
-:root[data-theme=dark] .care h3{color:var(--sand)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .care h3{color:var(--sand)}}
-.note{margin-top:26px;background:var(--paper);border-left:3px solid var(--gold);border-radius:10px;padding:16px 20px;max-width:820px}
-/* team */
-.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:26px}
-.person{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;gap:14px;align-items:center}
-.av{flex:0 0 56px;height:56px;border-radius:50%;background:var(--brown);color:var(--sand);font:700 19px/56px Domine,serif;text-align:center}
-.person b{display:block;color:var(--ink);font-size:17px}.person span{font-size:15px;color:var(--muted)}
-.why{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
-.why li{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px}
-.why b{color:var(--ink)}
-/* faq */
-.faq .wrap{max-width:860px}
-details{border-bottom:1px solid var(--line);padding:4px 0}
-summary{cursor:pointer;list-style:none;padding:16px 36px 16px 0;font-weight:700;color:var(--ink);font-size:18px;position:relative;min-height:44px}
+.route-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:end}
+.steps{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:var(--brown);opacity:.35}
+.steps li{counter-increment:s;padding-right:20px;position:relative}
+.steps li::before{content:counter(s,decimal-leading-zero);display:grid;place-items:center;width:56px;height:56px;background:var(--brown);color:#fff;font:400 18px var(--serif);margin-bottom:22px;position:relative}
+.steps li:first-child::before{background:var(--darker)}
+.steps h3{font-size:17px;margin-bottom:8px}
+.steps p{font-size:14.5px;font-weight:300;margin:0}
+
+/* Consulta */
+.start .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(36px,6vw,96px);align-items:start}
+.how{list-style:none;padding:0;margin:28px 0 0}
+.how li{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);font-weight:300}
+.how li b{font-weight:700;color:var(--ink)}
+.how li span{font:400 22px/1 var(--serif);color:var(--gold);padding-top:4px}
+.fee{background:var(--brown);color:#efe4da;padding:clamp(28px,3.5vw,44px);position:relative;box-shadow:24px 24px 0 var(--cream)}
+.fee .label{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sand)}
+.fee .amt{display:flex;align-items:baseline;gap:10px;margin:14px 0 6px;color:#fff}
+.fee .amt b{font:400 clamp(56px,7vw,84px)/1 var(--serif);letter-spacing:-.03em}
+.fee .amt small{font-size:16px;font-weight:600;color:var(--sand)}
+.fee .disc{font-weight:600;color:#fff;margin-bottom:20px}
+.fee ul{list-style:none;padding:0;margin:0 0 26px;font-weight:300}
+.fee li{padding:8px 0 8px 26px;position:relative;border-top:1px solid rgba(255,255,255,.14)}
+.fee li::before{content:"";position:absolute;left:2px;top:15px;width:10px;height:6px;border:solid var(--sand);border-width:0 0 2px 2px;transform:rotate(-45deg)}
+.fee .ref{font-size:14px;color:var(--sand);margin:20px 0 0}
+
+/* Cuidados */
+.care{background:var(--bg)}
+.care-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 40px;margin-top:48px}
+.care-grid article{border-top:2px solid var(--ink);padding-top:22px}
+.care-grid .n{font:400 14px var(--serif);color:var(--gold);margin-bottom:10px;display:block}
+.care-grid h3{font-size:18px;margin-bottom:8px}
+.care-grid p{font-size:15px;font-weight:300;margin:0}
+.note{margin-top:64px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;background:var(--paper);padding:32px;border-left:4px solid var(--brown)}
+.note b{font:400 20px/1.3 var(--serif);color:var(--ink)}
+.note p{margin:0;font-weight:300}
+
+/* Preguntas */
+.faq .cols{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(32px,6vw,96px)}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:22px 48px 22px 0;font-weight:600;color:var(--ink);font-size:17.5px;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:6px;top:12px;font:400 26px Domine,serif;color:var(--gold)}
-details[open] summary::after{content:"–"}
-details p{font-size:16px;padding-right:20px}
-/* contact */
-.contact{background:var(--dark);color:#e9dfd5}
-.contact h2{color:#fbf6f0}.contact .sec-k{color:var(--sand)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px)}
-form{background:#fffdfa;color:#4a3b33;border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
-:root[data-theme=dark] form{background:#2a201b;color:#d9cdc2}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) form{background:#2a201b;color:#d9cdc2}}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-label{display:grid;gap:5px;font-weight:700;font-size:15px}
-label .opt{font-weight:400;color:var(--muted)}
-input,select,textarea{font:16px "Nunito Sans",sans-serif;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px;width:100%}
-textarea{min-height:96px;resize:vertical}
-.err{color:#b3261e;font-size:14px;font-weight:700;min-height:0}
-:root[data-theme=dark] .err{color:#f2b8b5}
-.priv{font-size:13.5px;color:var(--muted);margin:0}
-.done{display:none;background:var(--bg);border-radius:12px;padding:16px;border:1.5px solid var(--gold)}
-.done.on{display:block}
-.done p{margin:0 0 10px;font-size:15.5px;color:var(--ink)}
-.info dl{margin:22px 0}
-.info dt{font-size:14px;font-weight:700;color:var(--sand);margin-top:14px}
-.info dd{margin:2px 0 0;color:#efe5db}
-.info dd a{color:#efe5db;text-decoration-color:rgba(233,201,154,.5);text-underline-offset:3px}
-.qr{display:flex;gap:16px;align-items:center;background:var(--brown);border-radius:14px;padding:14px;margin-top:22px}
-.qr img{width:104px;height:104px;background:#fff;border-radius:8px;padding:5px;flex:none}
-.qr b{color:#fff;display:block;font-size:17px}
-.qrs{display:flex;flex-wrap:wrap;gap:16px;margin-top:18px}
-.qrs figure{margin:0;text-align:center;font-size:14px;color:#e9dfd5}
-.qrs img{width:92px;height:92px;background:#fff;border-radius:8px;padding:4px;display:block;margin-bottom:4px}
-footer{background:#2b211c;color:#bfb0a3;font-size:14px;padding:26px max(5vw,18px)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
-footer a{color:#e9dfd5}
-.fab{position:fixed;right:18px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:30;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px -6px rgba(0,0,0,.45)}
+summary::after{content:"";position:absolute;right:8px;top:30px;width:10px;height:10px;border:solid var(--brown);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .25s var(--ease)}
+details[open] summary::after{transform:rotate(-135deg);top:34px}
+details p{font-weight:300;font-size:16px;padding:0 40px 10px 0}
+
+/* Equipo */
+.team-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:56px}
+.person figure{margin:0 0 20px;aspect-ratio:4/5;overflow:hidden;background:var(--cream);position:relative}
+.person figure img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(1) contrast(1.04);transition:filter .5s var(--ease),transform .7s var(--ease)}
+.person:hover figure img{transform:scale(1.03)}
+.person figure::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:6px;background:var(--brown)}
+.person h3{font-size:19px;letter-spacing:-.01em;line-height:1.3}
+.person .role{color:var(--brown);font-weight:600;font-size:14px;line-height:1.45;margin:6px 0 12px}
+.person p{font-size:15px;font-weight:300;margin:0 0 10px}
+.person details{border:0}.person summary{font-size:14px;color:var(--brown);padding:4px 24px 4px 0;font-weight:700;display:inline-block}
+.person summary::after{top:9px;right:4px;width:7px;height:7px}.person details[open] summary::after{top:13px}
+.person details p{padding:6px 0 0}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:56px;padding:0;list-style:none}
+.why li{font-weight:300;font-size:15.5px;border-left:1px solid var(--line);padding-left:20px}
+.why b{display:block;font-weight:700;color:var(--ink);font-size:17px;margin-bottom:4px}
+
+/* Contacto */
+.contact{background:var(--darker)}
+.contact .cols{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,6vw,96px)}
+form{background:var(--paper);color:var(--text);padding:clamp(24px,3.5vw,44px);display:grid;gap:16px;margin-top:28px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+label .opt{font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted)}
+input,select,textarea{font:400 16px var(--sans);padding:12px 2px;border:0;border-bottom:1.5px solid var(--line);background:transparent;color:var(--ink);min-height:46px;width:100%;border-radius:0;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--brown)}
+textarea{min-height:88px;resize:vertical}
+.err{color:#b3261e;font-size:14px;font-weight:700}
+.err:empty{display:none}
+.priv{font-size:13px;color:var(--muted);margin:0}
+.done{display:none;background:var(--cream);padding:18px;border-left:3px solid var(--wa)}
+.done.on{display:block}.done p{margin:0 0 10px;font-size:15px;color:var(--ink)}
+.info dl{margin:0}
+.info dt{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);margin-top:26px}
+.info dt:first-child{margin-top:0}
+.info dd{margin:6px 0 0;color:#f3ebe3;font-size:17px;font-weight:300}
+.info dd a{text-decoration:none;border-bottom:1px solid rgba(233,201,154,.35)}.info dd a:hover{border-color:var(--sand)}
+.qr{display:flex;gap:20px;align-items:center;background:var(--brown);padding:20px;margin-top:36px}
+.qr img{width:108px;height:108px;background:#fff;padding:6px;flex:none}
+.qr b{color:#fff;display:block;font-size:17px;margin-bottom:4px}
+.qr div{font-size:15px;font-weight:300;color:#efe4da}
+.qrs{display:flex;flex-wrap:wrap;gap:20px;margin-top:22px}
+.qrs figure{margin:0;font-size:13px;color:#cfc1b5;text-align:center}
+.qrs img{width:88px;height:88px;background:#fff;padding:4px;margin-bottom:6px}
+
+/* Pie */
+footer{background:#120d0a;color:#a8988b;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center;padding-block:36px}
+footer .fb{display:flex;align-items:center;gap:16px}
+footer .fb img{height:46px;width:auto}
+footer nav{display:flex;flex-wrap:wrap;gap:20px}
+footer a{color:#e9dfd5;text-decoration:none}footer a:hover{color:var(--sand)}
+
+.fab{position:fixed;right:18px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:30;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px -6px rgba(0,0,0,.45);transition:transform .2s var(--ease)}
+.fab:hover{transform:scale(1.06)}
 .fab svg{width:30px;height:30px;color:#fff}
-@media(max-width:820px){.hero .wrap,.start .wrap,.contact .wrap{grid-template-columns:1fr}.sheet{transform:none;max-width:520px}}
-@media(max-width:560px){.row{grid-template-columns:1fr}.brand small{display:none}.nav .btn span{display:none}.nav .btn{padding:9px 13px}.sheet{padding:20px 16px}.sheet li{font-size:14px}.seal{width:70px;height:70px;font-size:10px}.qr img{width:84px;height:84px}}
+
+/* Aparición suave al hacer scroll */
+@media (prefers-reduced-motion:no-preference){
+  .js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .js .rv.in{opacity:1;transform:none}
+  .hero .wrap>*{animation:up .9s var(--ease) both}.hero .wrap>*:nth-child(2){animation-delay:.08s}.hero .wrap>*:nth-child(3){animation-delay:.18s}
+  @keyframes up{from{opacity:0;transform:translateY(20px)}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+
+/* Responsive */
+@media(max-width:1080px){
+  .steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:44px}.steps::before{display:none}
+  .team{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px}
+}
+@media(max-width:960px){
+  .burger{display:block}
+  .menu{position:fixed;inset:0;z-index:-1;height:auto;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;padding:120px var(--pad) 40px;background:var(--darker);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+  .menu a{font-size:26px;font-weight:300;padding:8px 0}
+  .menu .btn{font-size:16px;margin-top:20px}
+  .menu-open .menu{opacity:1;visibility:visible}
+  .intro .cols,.pm-head,.start .cols,.faq .cols,.team-head,.contact .cols{grid-template-columns:1fr}
+  .svc-grid,.pm-grid{grid-template-columns:1fr 1fr}
+  .svc,.svc:not(:nth-child(3n+1)){padding:32px 24px 32px 0;border-left:0}.svc:nth-child(2n){padding-left:24px;border-left:1px solid var(--line)}
+  .figures .box{grid-template-columns:1fr 1fr;row-gap:36px}
+  .care-grid{grid-template-columns:1fr 1fr}
+  .fee{box-shadow:14px 14px 0 var(--cream)}
+}
+@media(max-width:640px){
+  body{font-size:16px}
+  .tile{width:84px;height:84px}.tile img{height:58px}
+  .top.solid .tile{width:68px;height:68px}.top.solid .tile img{height:46px}
+  .burger{margin-top:10px}
+  .hero .ph img{object-position:58% 0}
+  .hero .eyebrow{font-size:12px;letter-spacing:.12em}.hero .eyebrow::before{width:24px}
+  .hero::before{background:linear-gradient(0deg,rgba(29,22,18,.95) 0%,rgba(29,22,18,.7) 45%,rgba(29,22,18,.15) 80%)}
+    .mv,.svc-grid,.pm-grid,.care-grid,.why,.frow{grid-template-columns:1fr}
+  .svc,.svc:nth-child(2n),.svc:not(:nth-child(3n+1)){padding:28px 0;border-left:0}
+  .steps{grid-template-columns:1fr;row-gap:0}
+  .steps li{display:grid;grid-template-columns:56px 1fr;column-gap:18px;padding:0 0 28px}
+  .steps li::before{grid-row:span 2;margin:0}
+  .team{grid-template-columns:1fr}
+  .person figure{aspect-ratio:1}
+  .note{grid-template-columns:1fr;gap:10px;padding:24px}
+  .qr img{width:88px;height:88px}
+}
 </style>
 </head>
 <body>
+<script>document.documentElement.classList.add('js')</script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="ribbon" viewBox="0 0 40 60"><path fill="currentColor" d="M20 3c-6 0-10 4.6-10 10.4 0 4.2 2.3 8.8 5.2 13.2L3 54l7.2-1.6L14 59l11-23.6c3.3 5.3 6.4 10.6 7.8 13.4l7.2-1.6L26.2 21C28.6 17.6 30 14.6 30 12.6 30 7.4 26 3 20 3Zm0 6c2.4 0 4 1.7 4 3.9 0 1.6-1.4 4.3-3.6 7.6-2.4-3.5-4.4-6.6-4.4-8C16 10.8 17.6 9 20 9Z"/></symbol>
 </svg>
 
-<header>
-  <nav class="nav" aria-label="Principal">
-    <a class="brand" href="#inicio"><img src="logo.png" alt="Familia Legal" width="28" height="44"><span>Familia Legal<small>Abogados de familia · Quito</small></span></a>
-    <div class="links">
-      <a href="#inicio" data-tab="inicio">Inicio</a><a href="#equipo" data-tab="equipo">Nuestro equipo</a><a href="#familia" data-tab="familia">Derecho de Familia</a><a href="#post-mortem" data-tab="post-mortem">Servicio Legal Post Mortem</a><a href="#contactos" data-tab="contactos">Contactos</a>
-    </div>
-    <a class="btn btn-wa js-wa" href="https://wa.me/593984687212" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>WhatsApp</span></a>
-  </nav>
+<a class="sr" href="#main">Saltar al contenido</a>
+
+<header class="top" id="top">
+  <div class="bar">
+    <a class="tile" href="#inicio" aria-label="Familia Legal, inicio"><img src="logo.png" alt="Familia Legal" width="240" height="377"></a>
+    <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#familia">Derecho de Familia</a>
+      <a href="#post-mortem">Post Mortem</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#contactos">Contacto</a>
+      <a class="btn btn-wa js-wa" href="https://wa.me/593984687212" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
+    </nav>
+  </div>
 </header>
 
-<main>
-<div class="view" id="inicio">
-<section class="hero band">
+<main id="main">
+
+<!-- Portada -->
+<section class="hero" id="inicio">
+  <div class="ph"><img src="equipo-invertida.jpg" alt="" width="880" height="1100" fetchpriority="high"></div>
   <div class="wrap">
-    <div>
-      <div class="k">Somos una firma especializada en derecho de familia · Quito, Ecuador</div>
-      <h1>Familia Legal</h1>
-      <div class="tag">Nosotros cuidamos el derecho<br>de quien más amas tú.</div>
-      <div class="stat"><b>+300</b><span>casos de éxito<br>en derecho de familia</span></div>
-      <p>Acompañamos a las familias en sus momentos más importantes y más difíciles, con cercanía, respeto y total transparencia. Diez años de experiencia y abogados que le atienden de principio a fin.</p>
-      <div class="cta">
-        <a class="btn btn-wa js-wa" href="https://wa.me/593984687212" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Escríbanos por WhatsApp</a>
-        <a class="btn btn-ghost" href="#familia">Nuestros servicios</a>
+    <div class="eyebrow">Abogados de familia · Quito, Ecuador</div>
+    <h1>Cuidamos el derecho de <b>quien más amas.</b></h1>
+    <div class="panel">
+      <p class="q">Más de 300 casos de éxito acompañando a las familias en sus momentos más importantes y más difíciles.</p>
+      <div class="row">
+        <a class="btn btn-dark js-wa" href="https://wa.me/593984687212" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Escríbanos</a>
+        <a class="btn btn-line" href="#familia">Nuestros servicios</a>
       </div>
-      <ul class="topics" aria-label="Áreas"><li>Divorcios</li><li>Alimentos</li><li>Visitas</li><li>Tenencia</li><li>Sociedad conyugal</li><li>Post Mortem</li></ul>
-    </div>
-    <figure class="photo hphoto"><img class="team-img" src="equipo.jpg" alt="Equipo de abogados de Familia Legal" width="880" height="1100"></figure>
-  </div>
-</section>
-
-<section class="band" id="nosotros">
-  <div class="wrap">
-    <div class="sec-k">Quiénes somos</div>
-    <h2>Una firma especializada en derecho de familia</h2>
-    <div class="mv">
-      <div class="mvc"><h3>Misión</h3><p>Somos una firma de abogados especialistas en derecho de familia. Desde hace 10 años hemos acompañado a las familias a cuidar el derecho de quien más aman, de una forma ética, transparente y con empatía. Somos la primera firma especializada en Ecuador en derecho post mortem.</p></div>
-      <div class="mvc"><h3>Visión</h3><p>Ser la firma de derecho de familia de referencia en el Ecuador, reconocida por la confianza de las familias, la calidad humana de nuestro equipo en el acompañamiento y los resultados que logramos en cada caso.</p></div>
-    </div>
-    <div class="howw">
-      <h3>Cómo trabajamos su caso</h3>
-      <ol><li>Reunión inicial</li><li>Análisis del caso</li><li>Hoja de ruta y honorarios</li><li>Trámite o proceso</li><li>Informe de cada avance</li><li>Cierre del caso</li></ol>
     </div>
   </div>
 </section>
-<section class="band" style="padding-top:0">
+
+<!-- Presentación -->
+<section class="intro sec" id="nosotros">
   <div class="wrap">
-    <div class="next">
-      <a href="#equipo"><b>Nuestro equipo</b><span>Abogados especializados en derecho de familia que le atienden de principio a fin.</span><em>Conocer al equipo</em></a>
-      <a href="#familia"><b>Derecho de Familia</b><span>Divorcios, alimentos, visitas, tenencia y sociedad conyugal.</span><em>Ver los servicios</em></a>
-      <a href="#post-mortem"><b>Servicio Legal Post Mortem</b><span>Herencias, posesión efectiva, IESS, seguros y deudas tras la partida de un ser querido. Ruta en 6 etapas.</span><em>Ver el servicio</em></a>
+    <div class="cols">
+      <div class="rv"><h2 class="kicker">Nosotros</h2></div>
+      <div class="rv">
+        <p class="lead">Somos una firma de abogados especialistas en derecho de familia. Desde hace diez años acompañamos a las familias a cuidar el derecho de quien más aman, de forma ética, transparente y con empatía. Somos la primera firma especializada en el Ecuador en derecho post mortem.</p>
+        <div class="mv">
+          <div><h3>Misión</h3><p>Acompañar a cada familia con cercanía, respeto y total transparencia, con abogados que le atienden de principio a fin.</p></div>
+          <div><h3>Visión</h3><p>Ser la firma de derecho de familia de referencia en el Ecuador, reconocida por la confianza de las familias, la calidad humana de nuestro equipo y los resultados de cada caso.</p></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
-<section class="band" style="background:var(--dark);color:#efe5db;padding-block:36px"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between"><div><b style="font:400 24px/1.25 Domine,serif;color:#fbf6f0">¿Necesita asesoría?</b><div>Escríbanos y agendamos una reunión.</div></div><div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-wa js-wa" href="https://wa.me/593984687212" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a><a class="btn btn-ghost" href="#contactos">Ver contactos</a></div></div></section>
-</div>
 
-<div class="view" id="equipo" hidden>
-<div class="tabhead"><div class="wrap"><div class="k">Nuestro equipo</div><h1>Conócenos</h1><p>Abogados que le acompañan de principio a fin. Más de 300 casos de éxito en derecho de familia.</p></div></div>
-<section class="band" id="equipo-s">
+<!-- Servicios -->
+<section class="sec" id="familia">
   <div class="wrap">
-    <div class="sec-k">Nuestro equipo</div>
-    <h2>Un equipo que le acompaña</h2>
-    <p class="lede">Sabemos que los temas de familia nunca son solo legales. Por eso no solo resolvemos trámites: acompañamos a cada familia con cercanía, respeto y total transparencia, con casos de éxito que nos respaldan.</p>
-    <div class="bios">
-      <article class="bio"><img class="av" src="franco.jpg" alt="Ab. Paúl Franco" width="120" height="120"><div><h3>Ab. Paúl Franco</h3><div class="role">Director de Familia Legal Post Mortem · Abogado corporativo y patrimonio familiar</div><p>Abogado empresarial con amplia experiencia en Derecho Corporativo, Mercantil, Civil y Societario, brindando asesoría integral en asuntos legales, patrimoniales y familiares vinculados con la actividad empresarial, la protección de bienes y la planificación jurídica.</p></div></article>
-      <article class="bio"><img class="av" src="aulestia.jpg" alt="Ab. Ángel Aulestia" width="120" height="120"><div><h3>Ab. Ángel Aulestia</h3><div class="role">Director Jurídico de Familia Legal · Derecho de familia y penal · 10 años de experiencia</div><p>Abogado graduado de la Universidad de las Américas (UDLA), en libre ejercicio profesional, con una especialización en Derecho Penal por la Universidad Simón Bolívar.</p><details class="more-bio"><summary>Leer más</summary><p>A lo largo de su trayectoria profesional ha desarrollado experiencia en el patrocinio y asesoramiento jurídico en procesos de Derecho de Familia, así como en casos relacionados con violencia de género y violencia intrafamiliar. Su práctica profesional comprende también la intervención en asuntos de naturaleza penal vinculados al entorno familiar, abordando situaciones que requieren un conocimiento integral de las normas penales y de familia.</p><p>Su experiencia se enfoca en la defensa técnica, el patrocinio judicial y la protección de los derechos e intereses de sus representados, con especial atención a los casos que involucran situaciones de vulnerabilidad, violencia y vulneración de derechos dentro del núcleo familiar.</p></details></div></article>
-      <article class="bio"><img class="av" src="noboa.jpg" alt="Ab. Xavier Noboa" width="120" height="120"><div><h3>Ab. Xavier Noboa</h3><div class="role">CEO y fundador de Familia Legal · Derecho de familia · 4 años de experiencia</div><p>Abogado en libre ejercicio profesional, enfocado en el patrocinio y asesoramiento jurídico en materia de Derecho de Familia. Actualmente cursa una Maestría en Derecho de Familia y Derecho de Niñas, Niños y Adolescentes en la Universidad UTE.</p><details class="more-bio"><summary>Leer más</summary><p>Durante su trayectoria profesional ha intervenido en diversos procesos judiciales y procedimientos de mediación relacionados con el Derecho de Familia, adquiriendo experiencia en patrocinio judicial, negociación, resolución alternativa de conflictos y construcción de acuerdos. Ha participado en asuntos relacionados con pensiones alimenticias, tenencia, régimen de visitas, divorcios y otras controversias familiares.</p><p>Se caracteriza por su compromiso con la justicia, ética profesional, responsabilidad, capacidad de análisis jurídico y vocación por la defensa de los derechos e intereses de sus representados, con especial atención a la protección integral de los derechos de niñas, niños y adolescentes.</p></details></div></article>
-      <article class="bio"><img class="av" src="velasco.jpg" alt="Ab. Dayana Velasco" width="120" height="120"><div><h3>Ab. Dayana Velasco</h3><div class="role">Abogada Asociada · Derecho de familia</div><p>Abogada en Derecho de Familia, comprometida con brindar asesoría y acompañamiento legal personalizado, defendiendo los derechos e intereses de sus clientes con profesionalismo, ética y responsabilidad.</p></div></article>
+    <div class="rv">
+      <h2 class="kicker">Servicios</h2>
+      <p class="lead">Resolvemos los asuntos legales de su familia con un abogado especializado que conoce su caso y le mantiene informado en cada avance.</p>
     </div>
-    <ul class="why">
-      <li><b>10 años</b> de experiencia en derecho de familia</li>
-      <li><b>Abogados expertos</b> de principio a fin</li>
-      <li><b>Precios preferenciales</b>, entre los más accesibles</li>
-    </ul>
+    <div class="svc-grid" id="areas-g"></div>
   </div>
 </section>
 
-<section class="band" style="background:var(--dark);color:#efe5db;padding-block:36px"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between"><div><b style="font:400 24px/1.25 Domine,serif;color:#fbf6f0">¿Necesita asesoría?</b><div>Escríbanos y agendamos una reunión.</div></div><div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-wa js-wa" href="https://wa.me/593984687212" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a><a class="btn btn-ghost" href="#contactos">Ver contactos</a></div></div></section>
-</div>
-
-<div class="view" id="familia" hidden>
-<div class="tabhead"><div class="wrap"><div class="k">Servicios legales</div><h1>Derecho de Familia</h1><p>Resolvemos los asuntos legales de su familia con un abogado especializado que conoce su caso y le mantiene informado.</p></div></div>
-<section class="band" id="areas">
+<!-- Cifras -->
+<section class="figures" aria-label="Familia Legal en cifras">
   <div class="wrap">
-    
-    
-    <div class="grid" id="areas-g"></div>
+    <p class="claim rv">Sabemos que los temas de familia nunca son solo legales.</p>
+    <div class="box rv">
+      <div class="fig"><b data-n="300" data-p="+">+300</b><span>Casos de éxito</span></div>
+      <div class="fig"><b data-n="10">10</b><span>Años de experiencia</span></div>
+      <div class="fig"><b data-n="4">4</b><span>Abogados especialistas</span></div>
+      <div class="fig"><b data-n="6">6</b><span>Etapas, una ruta clara</span></div>
+    </div>
   </div>
 </section>
 
-<section class="band" style="background:var(--dark);color:#efe5db;padding-block:36px"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between"><div><b style="font:400 24px/1.25 Domine,serif;color:#fbf6f0">¿Necesita asesoría?</b><div>Escríbanos y agendamos una reunión.</div></div><div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-wa js-wa" href="https://wa.me/593984687212" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a><a class="btn btn-ghost" href="#contactos">Ver contactos</a></div></div></section>
-</div>
-
-<div class="view" id="post-mortem" hidden>
-<section class="band pm" id="pm-intro">
+<!-- Post Mortem -->
+<section class="pm sec on-dark" id="post-mortem">
   <div class="wrap">
-    <span class="badge">Servicio especializado</span>
-    <div class="sec-k">Servicio Legal Post Mortem</div>
-    <h2>Cuando un ser querido parte, quedan muchas preguntas</h2>
-    <div class="tag">Ustedes viven su duelo.<br>Nosotros nos encargamos de lo legal.</div>
-    <p class="lede">¿Quién hereda? ¿Cómo se cobra el montepío? ¿Qué pasa con las deudas, las cuentas y la casa? Somos una firma pionera en el Ecuador en derecho de familia post mortem y acompañamos a su familia en todo lo legal que viene después.</p>
-    <nav class="pmnav" aria-label="Servicio Post Mortem"><a href="#ruta">Ruta en 6 etapas</a><a href="#consulta">Cómo empezar</a><a href="#cuidados">Seis cuidados</a></nav>
-    <div class="grid" id="svcs"></div>
+    <div class="pm-head">
+      <div class="rv">
+        <svg class="ribbon" aria-hidden="true"><use href="#ribbon"/></svg>
+        <div class="badge">Servicio Legal Post Mortem</div>
+        <h2>Cuando un ser querido parte, <b>quedan muchas preguntas.</b></h2>
+      </div>
+      <div class="rv">
+        <p class="quote">Ustedes viven su duelo.<br>Nosotros nos encargamos de lo legal.</p>
+        <p class="lead" style="margin-top:24px">¿Quién hereda? ¿Cómo se cobra el montepío? ¿Qué pasa con las deudas, las cuentas y la casa? Acompañamos a su familia en todo lo legal que viene después.</p>
+      </div>
+    </div>
+    <div class="pm-grid rv" id="svcs"></div>
   </div>
 </section>
 
-<section class="band route" id="ruta">
+<!-- Ruta -->
+<section class="route sec" id="ruta">
   <div class="wrap">
-    <div class="sec-k">Post Mortem · Nuestra ruta en 6 etapas</div>
-    <h2>Un camino claro, etapa por etapa</h2>
-    <p class="lede">Usted sabe desde el inicio qué trámite sigue, cuánto tarda y cuánto cuesta. Le informamos de cada avance.</p>
-    <ol class="steps" id="steps"></ol>
+    <div class="route-top rv">
+      <div>
+        <h2 class="kicker">Nuestra ruta en 6 etapas</h2>
+        <p class="lead">Usted sabe desde el inicio qué trámite sigue, cuánto tarda y cuánto cuesta. Le informamos de cada avance.</p>
+      </div>
+      <a class="link" href="#consulta">Cómo empezar</a>
+    </div>
+    <ol class="steps rv" id="steps"></ol>
   </div>
 </section>
 
-<section class="band start" id="consulta">
-  <div class="wrap">
-    <div>
-      <div class="sec-k">Post Mortem · Empiece aquí</div>
-      <h2>Estamos para acompañarle</h2>
-      <p>Todo empieza con una reunión en nuestra oficina, después del sepelio, cuando usted lo decida. Revisamos su caso en detalle y le entregamos una hoja de ruta por escrito.</p>
+<!-- Consulta -->
+<section class="start sec" id="consulta">
+  <div class="wrap cols">
+    <div class="rv">
+      <h2 class="kicker">Empiece aquí</h2>
+      <p class="lead">Todo empieza con una reunión en nuestra oficina, después del sepelio, cuando usted lo decida. Revisamos su caso y le entregamos una hoja de ruta por escrito.</p>
       <ol class="how">
-        <li><span>1</span><div><b>Agende su reunión</b> por teléfono, WhatsApp o con el formulario de esta página.</div></li>
-        <li><span>2</span><div><b>Revisamos juntos</b> los bienes, las deudas, los herederos, el IESS y los seguros.</div></li>
-        <li><span>3</span><div><b>Le entregamos un plan por etapas</b> con los trámites, los plazos y el costo de cada una.</div></li>
-        <li><span>4</span><div><b>Nos encargamos de todo</b> y le mantenemos informado.</div></li>
+        <li><span>01</span><div><b>Agende su reunión</b> por teléfono, WhatsApp o con el formulario de esta página.</div></li>
+        <li><span>02</span><div><b>Revisamos juntos</b> los bienes, las deudas, los herederos, el IESS y los seguros.</div></li>
+        <li><span>03</span><div><b>Le entregamos un plan por etapas</b> con los trámites, los plazos y el costo de cada una.</div></li>
+        <li><span>04</span><div><b>Nos encargamos de todo</b> y le mantenemos informado.</div></li>
       </ol>
     </div>
-    <div class="fee">
-      <h3 style="font-size:clamp(26px,3vw,32px);margin-top:0">Su primera reunión</h3>
-      <p>Un abogado especializado revisa su caso completo con su familia.</p>
+    <aside class="fee rv" aria-label="Primera consulta">
+      <div class="label">Su primera consulta</div>
+      <div class="amt"><b>$30</b><small>USD</small></div>
+      <p class="disc">Se descuenta de los honorarios si continúa con nosotros.</p>
       <ul>
+        <li>Un abogado especializado revisa su caso completo</li>
         <li>Hoja de ruta por escrito para su familia</li>
         <li>Trámites, plazos y honorarios de cada etapa</li>
         <li>Usted decide con toda la información</li>
       </ul>
-      <a class="btn btn-wa js-wa" href="https://wa.me/593984687212" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar por WhatsApp</a>
-      <p class="ref" style="margin:18px 0 0">Precios preferenciales para las familias referidas por nuestras funerarias aliadas.</p>
+      <a class="btn btn-dark js-wa" href="https://wa.me/593984687212" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar por WhatsApp</a>
+      <p class="ref">Precios preferenciales para las familias referidas por nuestras funerarias aliadas.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- Cuidados -->
+<section class="care sec" id="cuidados">
+  <div class="wrap">
+    <div class="rv">
+      <h2 class="kicker">Seis cuidados para proteger su herencia</h2>
+      <p class="lead">Recomendaciones para la familia en las primeras semanas.</p>
     </div>
+    <div class="care-grid" id="care"></div>
+    <div class="note rv"><b>Nuestra sugerencia</b><p>En cada herencia hay circunstancias que la familia desconoce: deudas ocultas, herederos que no se conocían, plazos que vencen e impuestos. Hacerlo con abogados especializados es la forma más segura de lograr el mejor resultado y evitar problemas futuros.</p></div>
   </div>
 </section>
 
-<section class="band care" id="cuidados">
-  <div class="wrap">
-    <div class="sec-k">Post Mortem · Recomendaciones para la familia</div>
-    <h2>Seis cuidados para proteger su herencia</h2>
-    <div class="grid" id="care"></div>
-    <div class="note"><b>Nuestra sugerencia.</b> En cada herencia hay circunstancias que la familia desconoce: deudas ocultas, herederos que no se conocían, plazos que vencen e impuestos. Hacerlo con abogados especializados es la forma más segura de lograr el mejor resultado y evitar problemas futuros.</div>
+<!-- Preguntas -->
+<section class="faq sec" id="preguntas">
+  <div class="wrap cols">
+    <div class="rv">
+      <h2 class="kicker">Preguntas frecuentes</h2>
+      <p class="lead">Lo que más nos preguntan las familias sobre el Servicio Legal Post Mortem.</p>
+      <a class="link" href="#contactos">¿Otra duda? Escríbanos</a>
+    </div>
+    <div id="faq" class="rv"></div>
   </div>
 </section>
 
-<section class="band faq" id="preguntas" style="background:var(--cream)">
+<!-- Equipo -->
+<section class="sec" id="equipo" style="background:var(--bg)">
   <div class="wrap">
-    <div class="sec-k">Post Mortem · Preguntas frecuentes</div>
-    <h2>Lo que más nos preguntan</h2>
-    <div id="faq"></div>
+    <div class="team-head rv">
+      <h2 class="kicker">Equipo</h2>
+      <p class="lead">Un equipo de abogados que le acompaña de principio a fin. No solo resolvemos trámites: acompañamos a cada familia con cercanía, respeto y total transparencia.</p>
+    </div>
+    <div class="team">
+      <article class="person rv"><figure><img src="franco.jpg" alt="Ab. Paúl Franco" width="480" height="480" loading="lazy"></figure><h3>Ab. Paúl Franco</h3><div class="role">Director de Familia Legal Post Mortem · Corporativo y patrimonio familiar</div><p>Abogado empresarial con amplia experiencia en Derecho Corporativo, Mercantil, Civil y Societario, con asesoría integral en asuntos legales, patrimoniales y familiares, protección de bienes y planificación jurídica.</p></article>
+      <article class="person rv"><figure><img src="aulestia.jpg" alt="Ab. Ángel Aulestia" width="480" height="480" loading="lazy"></figure><h3>Ab. Ángel Aulestia</h3><div class="role">Director Jurídico · Derecho de familia y penal · 10 años de experiencia</div><p>Graduado de la Universidad de las Américas (UDLA), con especialización en Derecho Penal por la Universidad Simón Bolívar.</p><details><summary>Leer más</summary><p>Ha desarrollado experiencia en el patrocinio y asesoramiento en procesos de Derecho de Familia y en casos de violencia de género e intrafamiliar, así como en asuntos penales vinculados al entorno familiar. Su práctica se enfoca en la defensa técnica, el patrocinio judicial y la protección de los derechos de sus representados, con especial atención a situaciones de vulnerabilidad.</p></details></article>
+      <article class="person rv"><figure><img src="noboa.jpg" alt="Ab. Xavier Noboa" width="480" height="480" loading="lazy"></figure><h3>Ab. Xavier Noboa</h3><div class="role">CEO y fundador · Derecho de familia · 4 años de experiencia</div><p>Abogado en libre ejercicio, enfocado en Derecho de Familia. Cursa una Maestría en Derecho de Familia y Derecho de Niñas, Niños y Adolescentes en la Universidad UTE.</p><details><summary>Leer más</summary><p>Ha intervenido en procesos judiciales y mediaciones de pensiones alimenticias, tenencia, régimen de visitas, divorcios y otras controversias familiares, con experiencia en patrocinio, negociación y construcción de acuerdos. Se caracteriza por su compromiso con la justicia, la ética profesional y la protección integral de los derechos de niñas, niños y adolescentes.</p></details></article>
+      <article class="person rv"><figure><img src="velasco.jpg" alt="Ab. Dayana Velasco" width="480" height="480" loading="lazy"></figure><h3>Ab. Dayana Velasco</h3><div class="role">Abogada Asociada · Derecho de familia</div><p>Comprometida con brindar asesoría y acompañamiento legal personalizado, defendiendo los derechos e intereses de sus clientes con profesionalismo, ética y responsabilidad.</p></article>
+    </div>
+    <ul class="why rv">
+      <li><b>10 años</b>de experiencia en derecho de familia</li>
+      <li><b>Abogados expertos</b>que le atienden de principio a fin</li>
+      <li><b>Precios preferenciales</b>entre los más accesibles</li>
+    </ul>
   </div>
 </section>
 
-<section class="band" style="background:var(--dark);color:#efe5db;padding-block:36px"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between"><div><b style="font:400 24px/1.25 Domine,serif;color:#fbf6f0">¿Necesita asesoría?</b><div>Escríbanos y agendamos una reunión.</div></div><div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-wa js-wa" href="https://wa.me/593984687212" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a><a class="btn btn-ghost" href="#contactos">Ver contactos</a></div></div></section>
-</div>
-
-<div class="view" id="contactos" hidden>
-<div class="tabhead"><div class="wrap"><div class="k">Contactos</div><h1>Estamos para acompañarle</h1><p>Escríbanos por WhatsApp, llámenos o visítenos en nuestra oficina en Quito.</p></div></div>
-<section class="band contact" id="contacto">
-  <div class="wrap">
-    <div>
-      <div class="sec-k">Contáctenos</div>
-      <h2>Agende su reunión</h2>
-      <p style="margin-bottom:22px">Déjenos sus datos y le escribimos para coordinar la fecha. Al enviar, se abrirá WhatsApp con su mensaje listo.</p>
+<!-- Contacto -->
+<section class="contact sec on-dark" id="contactos">
+  <div class="wrap cols">
+    <div class="rv">
+      <h2 class="kicker">Contacto</h2>
+      <p class="lead">Déjenos sus datos y le escribimos para coordinar la reunión. Al enviar, se abrirá WhatsApp con su mensaje listo.</p>
       <form id="f" novalidate>
-        <div class="row">
+        <div class="frow">
           <label>Nombre<input id="f-name" name="nombre" autocomplete="name" required></label>
           <label>Teléfono<input id="f-tel" name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="09…" required></label>
         </div>
-        <div class="row">
-          <label>Ciudad <span class="opt">(opcional)</span><input id="f-city" name="ciudad" autocomplete="address-level2"></label>
+        <div class="frow">
+          <label><span>Ciudad <span class="opt">(opcional)</span></span><input id="f-city" name="ciudad" autocomplete="address-level2"></label>
           <label>Tema principal
             <select id="f-topic" name="tema">
               <optgroup label="Derecho de familia"><option>Alimentos (fijación, aumento o rebaja)</option><option>Alimentos para mujer embarazada</option><option>Tenencia o visitas</option><option>Retención indebida de menor</option><option>Patria potestad</option><option>Permiso de salida del país</option><option>Divorcio</option><option>Sociedad conyugal (inventario o partición)</option><option>Herencias</option><option>Trámite notarial</option><option>Otro tema de familia</option></optgroup><optgroup label="Servicio Legal Post Mortem"><option>Posesión efectiva y herencia</option><option>Montepío y beneficios del IESS</option><option>Seguros, bancos y deudas</option></optgroup><option>Aún no lo sé</option>
             </select>
           </label>
         </div>
-        <label>Cuéntenos brevemente su caso <span class="opt">(opcional)</span><textarea id="f-msg" name="mensaje"></textarea></label>
+        <label><span>Cuéntenos brevemente su caso <span class="opt">(opcional)</span></span><textarea id="f-msg" name="mensaje"></textarea></label>
         <label>¿Cuándo prefiere que le contactemos?
           <select id="f-when" name="horario"><option>Mañana</option><option>Tarde</option><option>Cualquier horario</option></select>
         </label>
@@ -424,25 +515,24 @@ footer a{color:#e9dfd5}
         <p class="priv">Sus datos se usan solo para responderle y son confidenciales.</p>
       </form>
     </div>
-    <div class="info">
+    <div class="info rv">
       <dl>
         <dt>Teléfono / WhatsApp</dt><dd><a href="tel:+593984687212">098-468-7212</a></dd>
         <dt>Correo</dt><dd><a href="mailto:familialegalnotificaciones@gmail.com">familialegalnotificaciones@gmail.com</a></dd>
         <dt>Oficina</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Edificio+Banco+Bolivariano+Av.+Naciones+Unidas+Quito" target="_blank" rel="noopener">PH, Edificio Banco Bolivariano, Av. Naciones Unidas, Quito</a></dd>
-        <dt>Redes</dt><dd><a href="https://www.instagram.com/familia_legal.ec" target="_blank" rel="noopener">Instagram @familia_legal.ec</a> · <a href="https://www.facebook.com/familialegalec" target="_blank" rel="noopener">Facebook familialegalec</a> · <a href="https://www.tiktok.com/@familialegalec" target="_blank" rel="noopener">TikTok @familialegalec</a></dd>
+        <dt>Redes</dt><dd><a href="https://www.instagram.com/familia_legal.ec" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/familialegalec" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@familialegalec" target="_blank" rel="noopener">TikTok</a></dd>
       </dl>
-      <div class="qr"><img src="qr_wa.png" alt="Código QR de WhatsApp"><div><b>Escanee y escríbanos</b>Abra la cámara de su teléfono y apunte al código.</div></div>
-      <div class="qrs"><figure><img src="qr_ig.png" alt="QR de Instagram">Instagram</figure><figure><img src="qr_fb.png" alt="QR de Facebook">Facebook</figure><figure><img src="qr_tt.png" alt="QR de TikTok">TikTok</figure></div>
+      <div class="qr"><img src="qr_wa.png" alt="Código QR de WhatsApp" width="108" height="108"><div><b>Escanee y escríbanos</b>Abra la cámara de su teléfono y apunte al código.</div></div>
+      <div class="qrs"><figure><img src="qr_ig.png" alt="QR de Instagram" width="88" height="88">Instagram</figure><figure><img src="qr_fb.png" alt="QR de Facebook" width="88" height="88">Facebook</figure><figure><img src="qr_tt.png" alt="QR de TikTok" width="88" height="88">TikTok</figure></div>
     </div>
   </div>
 </section>
-</div>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Familia Legal · Abogados de familia · Quito, Ecuador</span>
-    <span>¡Defendemos los derechos de quien más ama!</span>
+    <div class="fb"><img src="logo.png" alt="" width="29" height="46"><span>© <span id="yr">2026</span> Familia Legal · Abogados de familia · Quito, Ecuador</span></div>
+    <nav aria-label="Pie de página"><a href="#familia">Servicios</a><a href="#post-mortem">Post Mortem</a><a href="#equipo">Equipo</a><a href="#contactos">Contacto</a></nav>
   </div>
 </footer>
 
@@ -451,15 +541,28 @@ footer a{color:#e9dfd5}
 <script>
 {
 const WA='593984687212', MAIL='familialegalnotificaciones@gmail.com';
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
 const ic={
  casa:'<path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
  iess:'<path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
  seg:'<path d="M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18M12 3l9 5H3z"/>',
  auto:'<path d="M5 16V11l2-5h10l2 5v5M3 16h18v3H3zM7 19v1M17 19v1"/><circle cx="7.5" cy="13.5" r="1"/><circle cx="16.5" cy="13.5" r="1"/>',
  deuda:'<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/>',
- doc:'<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>'
+ doc:'<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>',
+ fam:'<circle cx="8" cy="7" r="3"/><circle cx="16" cy="7" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M12 20c0-3 2-5.5 4-6 3.3 0 6 2.7 6 6"/>',
+ nino:'<circle cx="9" cy="6" r="3"/><circle cx="17" cy="10" r="2"/><path d="M3 21c0-3.9 2.7-7 6-7s6 3.1 6 7M14 21c0-2.5 1.3-4.5 3-4.5s3 2 3 4.5"/>',
+ anillo:'<circle cx="9" cy="14" r="6"/><circle cx="15" cy="14" r="6"/><path d="M10 3h4l-2 3z"/>'
 };
+const svgI=i=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[i]}</svg>`;
+const areas=[
+ ['nino','Alimentos','Pensiones alimenticias justas para los hijos y la madre gestante.',['Fijación de pensión de alimentos','Alimentos para mujer embarazada','Incidente de aumento de pensión','Incidente de rebaja de pensión']],
+ ['fam','Niñez y adolescencia','Procesos que priorizan el interés superior de los hijos.',['Juicios de tenencia','Juicios de visitas','Retención indebida de menor','Patria potestad','Permisos de salida del país']],
+ ['anillo','Divorcios','Por la vía judicial o notarial, cuidando a cada miembro de la familia.',['Divorcio por causal','Divorcio por mutuo acuerdo','Divorcio en notaría']],
+ ['casa','Sociedad conyugal y herencias','Reparto ordenado de los bienes y deudas de la familia.',['Inventario de la sociedad conyugal','Partición de la sociedad conyugal','Herencias']],
+ ['doc','Trámites notariales','Todo tipo de trámites notariales, con plena validez legal y sin complicaciones.',['Testamentos y donaciones','Compraventas y poderes','Declaraciones juramentadas','Uniones de hecho','Autorizaciones de salida del país']],
+ ['iess','Servicio Legal Post Mortem','Todo lo legal tras la partida de un ser querido: herencia, IESS, seguros, bancos y deudas.',['Posesión efectiva','Montepío y beneficios del IESS','Seguros, bancos y deudas'],'#post-mortem']
+];
+$('areas-g').innerHTML=areas.map(([i,t,d,l,href])=>`<article class="svc rv">${svgI(i)}<h3>${t}</h3><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>${href?`<a class="link" href="${href}">Conocer el servicio</a>`:''}</article>`).join('');
 const svcs=[
  ['casa','Posesión efectiva y herencias','Certificados, trámite notarial e inscripción en el Registro de la Propiedad, sin errores que retrasen todo.'],
  ['iess','Montepío y beneficios del IESS','Montepío, auxilio de funerales, fondos de reserva y cesantía: lo que su familia tiene derecho a cobrar.'],
@@ -468,27 +571,16 @@ const svcs=[
  ['deuda','Deudas del fallecido','Revisamos qué se debe realmente y qué cubre cada seguro antes de pagar o negociar.'],
  ['doc','Impuestos y partición','Impuesto a la herencia con los beneficios que la ley permite, y reparto ordenado entre herederos.']
 ];
-const areas=[
- ['nino','Alimentos','Pensiones alimenticias justas para los hijos y la madre gestante.',['Fijación de pensión de alimentos','Fijación de alimentos para mujer embarazada','Incidente de aumento de pensión','Incidente de rebaja de pensión']],
- ['fam','Niñez y adolescencia','Procesos que priorizan el interés superior de los hijos.',['Juicios de tenencia','Juicios de visitas','Retención indebida de menor','Extinción o suspensión de la patria potestad','Permisos de salida del país']],
- ['anillo','Divorcios','Por la vía judicial o notarial, cuidando a cada miembro de la familia.',['Divorcio por causal','Divorcio por mutuo acuerdo','Divorcio en notaría']],
- ['casa','Sociedad conyugal y herencias','Reparto ordenado de los bienes y deudas de la familia.',['Inventario de la sociedad conyugal','Partición de la sociedad conyugal','Herencias']],
- ['doc','Trámites notariales','Realizamos todo tipo de trámites notariales, con plena validez legal y sin complicaciones.',['Testamentos','Donaciones','Compraventas','Poderes generales y especiales','Declaraciones juramentadas','Posesiones efectivas','Uniones de hecho','Autorizaciones de salida del país','Y todo tipo de trámite notarial']]
-];
-const ic2={fam:'<circle cx="8" cy="7" r="3"/><circle cx="16" cy="7" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M12 20c0-3 2-5.5 4-6 3.3 0 6 2.7 6 6"/>',nino:'<circle cx="9" cy="6" r="3"/><circle cx="17" cy="10" r="2"/><path d="M3 21c0-3.9 2.7-7 6-7s6 3.1 6 7M14 21c0-2.5 1.3-4.5 3-4.5s3 2 3 4.5"/>',anillo:'<circle cx="9" cy="14" r="6"/><circle cx="15" cy="14" r="6"/><path d="M10 3h4l-2 3z"/>'};
-Object.assign(ic,ic2);
-const svgI=i=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[i]}</svg>`;
-document.getElementById('areas-g').innerHTML=areas.map(([i,t,d,l])=>`<article class="svc">${svgI(i)}<h3>${t}</h3><p>${d}</p><ul class="svl">${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('')+`<article class="svc hl">${svgI('iess')}<h3>Servicio Legal Post Mortem</h3><p>Todo lo legal tras el fallecimiento de un ser querido: herencia, IESS, seguros, bancos y deudas.</p><a class="more" href="#post-mortem">Conocer el servicio</a></article>`;
-document.getElementById('svcs').innerHTML=svcs.map(([i,t,d])=>`<article class="svc pmc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></article>`).join('');
+$('svcs').innerHTML=svcs.map(([i,t,d])=>`<article>${svgI(i)}<h3>${t}</h3><p>${d}</p></article>`).join('');
 const steps=[
  ['Asesoría legal','Revisamos su caso y le entregamos su hoja de ruta.'],
  ['Posesión efectiva','Certificados, trámite notarial e inscripción en el Registro de la Propiedad.'],
  ['Inventario de bienes','Inmuebles, vehículos, cuentas, deudas y avalúos.'],
  ['Cobros y beneficios','Montepío, auxilio de funerales, seguros y fondos bancarios.'],
- ['Transferencias','Vehículos, inmuebles, deudas e impuesto a la herencia, aplicando los beneficios especiales que la ley permite.'],
+ ['Transferencias','Vehículos, inmuebles, deudas e impuesto a la herencia, con los beneficios que la ley permite.'],
  ['Partición y cierre','Reparto de los bienes entre herederos e inscripción a nombre de cada uno.']
 ];
-document.getElementById('steps').innerHTML=steps.map(([t,d])=>`<li><div><h3>${t}</h3><p>${d}</p></div></li>`).join('');
+$('steps').innerHTML=steps.map(([t,d])=>`<li><h3>${t}</h3><p>${d}</p></li>`).join('');
 const care=[
  ['No firme documentos sin asesoría','Cesiones de derechos, poderes, acuerdos con acreedores o entre herederos: primero revíselos con su abogado.'],
  ['No use las cuentas del fallecido','No retire dinero ni use sus tarjetas o banca en línea, aunque tenga las claves.'],
@@ -497,41 +589,53 @@ const care=[
  ['Guarde todos los documentos','Partida de defunción, escrituras, matrículas, pólizas, estados de cuenta y facturas del funeral. Entregue solo copias.'],
  ['No todo se resuelve con la posesión efectiva','No la otorgue sin conocer sus alcances y las obligaciones que adquiere, como las deudas del fallecido.']
 ];
-document.getElementById('care').innerHTML=care.map(([t,d],k)=>`<article class="svc"><div class="n">${k+1}</div><div><h3>${t}</h3><p>${d}</p></div></article>`).join('');
+$('care').innerHTML=care.map(([t,d],k)=>`<article class="rv"><span class="n">0${k+1}</span><h3>${t}</h3><p>${d}</p></article>`).join('');
 const faq=[
  ['¿Cuándo debemos empezar con los trámites?','Cuando la familia esté lista. Recomendamos una primera reunión en las semanas siguientes al sepelio, porque algunos plazos (como ciertos cobros y declaraciones de impuestos) corren desde la fecha del fallecimiento.'],
- ['¿Cuánto cuesta el servicio?','Depende de su caso. En la primera reunión le entregamos por escrito el costo de cada etapa, para que decida con toda la información.'],
+ ['¿Cuánto cuesta el servicio?','La primera consulta cuesta USD 30 y se descuenta de los honorarios si continúa con nosotros. En esa reunión le entregamos por escrito el costo de cada etapa, para que decida con toda la información.'],
  ['¿Qué documentos debo llevar a la primera reunión?','Si los tiene a mano: cédula y partida de defunción del fallecido, cédulas de los herederos, escrituras, matrículas de vehículos, pólizas de seguro y estados de cuenta. Si le falta algo, no se preocupe: le ayudamos a obtenerlo.'],
  ['¿Tenemos que contratar todas las etapas?','No. La hoja de ruta le muestra qué necesita su caso. Usted decide qué etapas contratar.'],
  ['¿Atienden fuera de Quito?','Nuestra oficina está en Quito. Escríbanos por WhatsApp y le indicamos cómo podemos ayudarle según la ciudad donde estén los bienes.'],
  ['¿Qué pasa si el fallecido tenía deudas?','Antes de pagar nada revisamos cada crédito y los seguros de desgravamen que podrían cancelarlo, y le explicamos qué obligaciones asumen los herederos.']
 ];
-document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
-document.getElementById('yr').textContent=new Date().getFullYear();
+$('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+$('yr').textContent=new Date().getFullYear();
 
 const base='Hola, Familia Legal. Quisiera agendar una consulta.';
 for(const a of document.querySelectorAll('.js-wa')) a.href=`https://wa.me/${WA}?text=${encodeURIComponent(base)}`;
 
-const views=[...document.querySelectorAll('.view')], tabs=[...document.querySelectorAll('[data-tab]')];
-const route=()=>{
-  const h=location.hash.slice(1)||'inicio';
-  const el=document.getElementById(h);
-  if(el&&!el.closest('.view')){el.scrollIntoView();return}
-  const v=(el&&el.closest('.view'))||views[0];
-  for(const x of views) x.hidden=x!==v;
-  for(const t of tabs){ if(t.dataset.tab===v.id) t.setAttribute('aria-current','page'); else t.removeAttribute('aria-current'); }
-  if(!el||el===v) window.scrollTo(0,0); else el.scrollIntoView();
-};
-addEventListener('hashchange',route); route();
-const f=document.getElementById('f'), err=document.getElementById('f-err'), done=document.getElementById('f-done');
-const v=id=>document.getElementById(id).value.trim();
+// Cabecera sólida al hacer scroll y menú móvil
+const top=$('top'), burger=top.querySelector('.burger');
+const onScroll=()=>top.classList.toggle('solid',scrollY>40);
+addEventListener('scroll',onScroll,{passive:true}); onScroll();
+const setMenu=o=>{document.body.classList.toggle('menu-open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')};
+burger.addEventListener('click',()=>setMenu(!document.body.classList.contains('menu-open')));
+for(const a of top.querySelectorAll('.menu a')) a.addEventListener('click',()=>setMenu(false));
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+
+// Enlace activo del menú según la sección visible
+const links=[...top.querySelectorAll('.menu a[href^="#"]')];
+const secMap={'inicio':'inicio','nosotros':'nosotros','familia':'familia','post-mortem':'post-mortem','ruta':'post-mortem','consulta':'post-mortem','cuidados':'post-mortem','preguntas':'post-mortem','equipo':'equipo','contactos':'contactos'};
+const so=new IntersectionObserver(es=>{for(const e of es) if(e.isIntersecting){const k=secMap[e.target.id];for(const l of links) l.classList.toggle('on',l.getAttribute('href')==='#'+k)}},{rootMargin:'-45% 0px -50% 0px'});
+for(const id of Object.keys(secMap)){const el=$(id); if(el) so.observe(el)}
+
+// Aparición y contadores
+const nums=[...document.querySelectorAll('[data-n]')];
+const count=el=>{const n=+el.dataset.n,p=el.dataset.p||'',t0=performance.now(),d=1400;const f=t=>{const k=Math.min(1,(t-t0)/d),v=Math.round(n*(1-Math.pow(1-k,3)));el.textContent=p+v;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>{for(const e of es) if(e.isIntersecting){e.target.classList.add('in');if(!reduce) e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)}},{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// Formulario a WhatsApp
+const f=$('f'), err=$('f-err'), done=$('f-done');
+const v=id=>$(id).value.trim();
 f.addEventListener('submit',e=>{
   e.preventDefault();
   const name=v('f-name'), tel=v('f-tel');
   const missing=[];
   if(name.length<2) missing.push('su nombre');
   if(tel.replace(/\D/g,'').length<7) missing.push('un teléfono válido');
-  if(missing.length){err.textContent='Por favor indique '+missing.join(' y ')+'.';(name.length<2?document.getElementById('f-name'):document.getElementById('f-tel')).focus();return}
+  if(missing.length){err.textContent='Por favor indique '+missing.join(' y ')+'.';(name.length<2?$('f-name'):$('f-tel')).focus();return}
   err.textContent='';
   const lines=['Hola, Familia Legal. Quisiera agendar una reunión.','','Nombre: '+name,'Teléfono: '+tel];
   if(v('f-city')) lines.push('Ciudad: '+v('f-city'));
@@ -539,10 +643,10 @@ f.addEventListener('submit',e=>{
   if(v('f-msg')) lines.push('','Mi caso: '+v('f-msg'));
   const text=lines.join('\n');
   const url=`https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
-  document.getElementById('f-link').href=url;
-  document.getElementById('f-mail').href=`mailto:${MAIL}?subject=${encodeURIComponent('Reunión: '+name)}&body=${encodeURIComponent(text)}`;
+  $('f-link').href=url;
+  $('f-mail').href=`mailto:${MAIL}?subject=${encodeURIComponent('Reunión: '+name)}&body=${encodeURIComponent(text)}`;
   done.classList.add('on');
-  try{ if(!window.open(url,'_blank','noopener')) {} }catch(_){}
+  try{ window.open(url,'_blank','noopener') }catch(_){}
   done.scrollIntoView({block:'nearest'});
 });
 }
