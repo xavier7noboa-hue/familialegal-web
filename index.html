@@ -278,9 +278,12 @@ footer a{color:#e9dfd5;text-decoration:none}footer a:hover{color:var(--sand)}
   .tile{width:84px;height:84px}.tile img{height:58px}
   .top.solid .tile{width:68px;height:68px}.top.solid .tile img{height:46px}
   .burger{margin-top:10px}
-  .hero .ph img{object-position:58% 0}
+  .hero{display:block;min-height:0}.hero::before{display:none}
+  .hero .ph{position:relative;inset:auto;aspect-ratio:4/4.4;z-index:0}
+  .hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--darker) 0%,rgba(29,22,18,0) 45%),linear-gradient(180deg,rgba(29,22,18,.55),transparent 30%)}
+  .hero .ph img{object-position:50% 18%}
+  .hero .wrap{padding-top:0;margin-top:-90px;position:relative;z-index:1}
   .hero .eyebrow{font-size:12px;letter-spacing:.12em}.hero .eyebrow::before{width:24px}
-  .hero::before{background:linear-gradient(0deg,rgba(29,22,18,.95) 0%,rgba(29,22,18,.7) 45%,rgba(29,22,18,.15) 80%)}
     .mv,.svc-grid,.pm-grid,.care-grid,.why,.frow{grid-template-columns:1fr}
   .svc,.svc:nth-child(2n),.svc:not(:nth-child(3n+1)){padding:28px 0;border-left:0}
   .steps{grid-template-columns:1fr;row-gap:0}
